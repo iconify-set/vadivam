@@ -1,0 +1,31 @@
+{
+    "prefix": "vadivam",
+    "name": "Vadivam",
+    "total": 2020,
+    "version": "0.0.82",
+    "author": {
+        "name": "Praveen Juge",
+        "url": "https://github.com/praveenjuge/vadivam"
+    },
+    "license": {
+        "title": "MIT",
+        "spdx": "MIT",
+        "url": "https://github.com/praveenjuge/vadivam/blob/main/LICENSE"
+    },
+    "samples": [
+        "axis-3d",
+        "flag",
+        "app-window-mac",
+        "frame",
+        "power",
+        "library"
+    ],
+    "height": 24,
+    "category": "UI 24px",
+    "tags": [
+        "Precise Shapes",
+        "Has Padding",
+        "Uses Stroke"
+    ],
+    "palette": false
+}
