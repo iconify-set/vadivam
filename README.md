@@ -47,12 +47,12 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `vadivam` |
-| Icons | 2,020 |
+| Icons | 2,070 |
 | Deprecated icons | 6 (hidden by Iconify, still rendered) |
 | Author | [Praveen Juge](https://github.com/praveenjuge/vadivam) |
 | License | [MIT](https://github.com/praveenjuge/vadivam/blob/main/LICENSE) (`MIT`) |
 | Category | UI 24px |
-| Upstream version | 0.0.82 |
+| Upstream version | 0.0.83 |
 | Grid height | 24px |
 | Colors | Monotone (uses `currentColor`) |
 | Tags | Precise Shapes, Has Padding, Uses Stroke |

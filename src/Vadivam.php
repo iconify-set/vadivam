@@ -157,6 +157,24 @@ enum Vadivam: string
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:app-window-mac */
     case AppWindowMac = 'vadivam:app-window-mac';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:app-window-mac-minus */
+    case AppWindowMacMinus = 'vadivam:app-window-mac-minus';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:app-window-mac-plus */
+    case AppWindowMacPlus = 'vadivam:app-window-mac-plus';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:app-window-mac-x */
+    case AppWindowMacX = 'vadivam:app-window-mac-x';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:app-window-minus */
+    case AppWindowMinus = 'vadivam:app-window-minus';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:app-window-plus */
+    case AppWindowPlus = 'vadivam:app-window-plus';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:app-window-x */
+    case AppWindowX = 'vadivam:app-window-x';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:apple */
     case Apple = 'vadivam:apple';
 
@@ -310,11 +328,38 @@ enum Vadivam: string
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:arrow-up-z-a */
     case ArrowUpZA = 'vadivam:arrow-up-z-a';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:arrows-from-axis-dashed-horizontal */
+    case ArrowsFromAxisDashedHorizontal = 'vadivam:arrows-from-axis-dashed-horizontal';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:arrows-from-axis-dashed-vertical */
+    case ArrowsFromAxisDashedVertical = 'vadivam:arrows-from-axis-dashed-vertical';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:arrows-from-axis-horizontal */
+    case ArrowsFromAxisHorizontal = 'vadivam:arrows-from-axis-horizontal';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:arrows-from-axis-vertical */
+    case ArrowsFromAxisVertical = 'vadivam:arrows-from-axis-vertical';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:arrows-to-axis-dashed-horizontal */
+    case ArrowsToAxisDashedHorizontal = 'vadivam:arrows-to-axis-dashed-horizontal';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:arrows-to-axis-dashed-vertical */
+    case ArrowsToAxisDashedVertical = 'vadivam:arrows-to-axis-dashed-vertical';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:arrows-to-axis-horizontal */
+    case ArrowsToAxisHorizontal = 'vadivam:arrows-to-axis-horizontal';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:arrows-to-axis-vertical */
+    case ArrowsToAxisVertical = 'vadivam:arrows-to-axis-vertical';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:arrows-up-from-line */
     case ArrowsUpFromLine = 'vadivam:arrows-up-from-line';
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:asterisk */
     case Asterisk = 'vadivam:asterisk';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:asterism */
+    case Asterism = 'vadivam:asterism';
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:astroid */
     case Astroid = 'vadivam:astroid';
@@ -421,6 +466,9 @@ enum Vadivam: string
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:baggage-claim */
     case BaggageClaim = 'vadivam:baggage-claim';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:balcony */
+    case Balcony = 'vadivam:balcony';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:ball-wave */
     case BallWave = 'vadivam:ball-wave';
 
@@ -460,8 +508,14 @@ enum Vadivam: string
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:barrel */
     case Barrel = 'vadivam:barrel';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:baseball */
+    case Baseball = 'vadivam:baseball';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:baseline */
     case Baseline = 'vadivam:baseline';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:basketball */
+    case Basketball = 'vadivam:basketball';
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:bath */
     case Bath = 'vadivam:bath';
@@ -489,6 +543,9 @@ enum Vadivam: string
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:battery-warning */
     case BatteryWarning = 'vadivam:battery-warning';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:beach-ball */
+    case BeachBall = 'vadivam:beach-ball';
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:beaker */
     case Beaker = 'vadivam:beaker';
@@ -727,11 +784,23 @@ enum Vadivam: string
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:bot */
     case Bot = 'vadivam:bot';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:bot-check */
+    case BotCheck = 'vadivam:bot-check';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:bot-message-square */
     case BotMessageSquare = 'vadivam:bot-message-square';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:bot-minus */
+    case BotMinus = 'vadivam:bot-minus';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:bot-off */
     case BotOff = 'vadivam:bot-off';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:bot-plus */
+    case BotPlus = 'vadivam:bot-plus';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:bot-x */
+    case BotX = 'vadivam:bot-x';
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:bottle-wine */
     case BottleWine = 'vadivam:bottle-wine';
@@ -739,8 +808,17 @@ enum Vadivam: string
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:bow-arrow */
     case BowArrow = 'vadivam:bow-arrow';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:bowl-chopsticks */
+    case BowlChopsticks = 'vadivam:bowl-chopsticks';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:bowling */
+    case Bowling = 'vadivam:bowling';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:box */
     case Box = 'vadivam:box';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:box-dashed */
+    case BoxDashed = 'vadivam:box-dashed';
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:boxes */
     case Boxes = 'vadivam:boxes';
@@ -748,8 +826,14 @@ enum Vadivam: string
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:boxes-linked */
     case BoxesLinked = 'vadivam:boxes-linked';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:boxing-glove */
+    case BoxingGlove = 'vadivam:boxing-glove';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:braces */
     case Braces = 'vadivam:braces';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:braces-sigma */
+    case BracesSigma = 'vadivam:braces-sigma';
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:brackets */
     case Brackets = 'vadivam:brackets';
@@ -822,6 +906,12 @@ enum Vadivam: string
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:bug-play */
     case BugPlay = 'vadivam:bug-play';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:bug-stop */
+    case BugStop = 'vadivam:bug-stop';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:bug-x */
+    case BugX = 'vadivam:bug-x';
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:building */
     case Building = 'vadivam:building';
@@ -964,6 +1054,9 @@ enum Vadivam: string
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:cannabis-off */
     case CannabisOff = 'vadivam:cannabis-off';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:cap */
+    case Cap = 'vadivam:cap';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:captions */
     case Captions = 'vadivam:captions';
 
@@ -987,6 +1080,30 @@ enum Vadivam: string
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:card-sim */
     case CardSim = 'vadivam:card-sim';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:carets-from-axis-dashed-horizontal */
+    case CaretsFromAxisDashedHorizontal = 'vadivam:carets-from-axis-dashed-horizontal';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:carets-from-axis-dashed-vertical */
+    case CaretsFromAxisDashedVertical = 'vadivam:carets-from-axis-dashed-vertical';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:carets-from-axis-horizontal */
+    case CaretsFromAxisHorizontal = 'vadivam:carets-from-axis-horizontal';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:carets-from-axis-vertical */
+    case CaretsFromAxisVertical = 'vadivam:carets-from-axis-vertical';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:carets-to-axis-dashed-horizontal */
+    case CaretsToAxisDashedHorizontal = 'vadivam:carets-to-axis-dashed-horizontal';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:carets-to-axis-dashed-vertical */
+    case CaretsToAxisDashedVertical = 'vadivam:carets-to-axis-dashed-vertical';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:carets-to-axis-horizontal */
+    case CaretsToAxisHorizontal = 'vadivam:carets-to-axis-horizontal';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:carets-to-axis-vertical */
+    case CaretsToAxisVertical = 'vadivam:carets-to-axis-vertical';
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:carrot */
     case Carrot = 'vadivam:carrot';
@@ -1114,6 +1231,9 @@ enum Vadivam: string
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:check-line */
     case CheckLine = 'vadivam:check-line';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:cheese */
+    case Cheese = 'vadivam:cheese';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:chef-hat */
     case ChefHat = 'vadivam:chef-hat';
 
@@ -1162,6 +1282,21 @@ enum Vadivam: string
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:chevrons-down-up */
     case ChevronsDownUp = 'vadivam:chevrons-down-up';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:chevrons-down-up-offset */
+    case ChevronsDownUpOffset = 'vadivam:chevrons-down-up-offset';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:chevrons-from-axis-dashed-horizontal */
+    case ChevronsFromAxisDashedHorizontal = 'vadivam:chevrons-from-axis-dashed-horizontal';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:chevrons-from-axis-dashed-vertical */
+    case ChevronsFromAxisDashedVertical = 'vadivam:chevrons-from-axis-dashed-vertical';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:chevrons-from-axis-horizontal */
+    case ChevronsFromAxisHorizontal = 'vadivam:chevrons-from-axis-horizontal';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:chevrons-from-axis-vertical */
+    case ChevronsFromAxisVertical = 'vadivam:chevrons-from-axis-vertical';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:chevrons-left */
     case ChevronsLeft = 'vadivam:chevrons-left';
 
@@ -1177,11 +1312,29 @@ enum Vadivam: string
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:chevrons-right-left */
     case ChevronsRightLeft = 'vadivam:chevrons-right-left';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:chevrons-right-left-offset */
+    case ChevronsRightLeftOffset = 'vadivam:chevrons-right-left-offset';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:chevrons-to-axis-dashed-horizontal */
+    case ChevronsToAxisDashedHorizontal = 'vadivam:chevrons-to-axis-dashed-horizontal';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:chevrons-to-axis-dashed-vertical */
+    case ChevronsToAxisDashedVertical = 'vadivam:chevrons-to-axis-dashed-vertical';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:chevrons-to-axis-horizontal */
+    case ChevronsToAxisHorizontal = 'vadivam:chevrons-to-axis-horizontal';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:chevrons-to-axis-vertical */
+    case ChevronsToAxisVertical = 'vadivam:chevrons-to-axis-vertical';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:chevrons-up */
     case ChevronsUp = 'vadivam:chevrons-up';
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:chevrons-up-down */
     case ChevronsUpDown = 'vadivam:chevrons-up-down';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:chocolate-bar */
+    case ChocolateBar = 'vadivam:chocolate-bar';
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:church */
     case Church = 'vadivam:church';
@@ -1192,6 +1345,9 @@ enum Vadivam: string
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:cigarette-off */
     case CigaretteOff = 'vadivam:cigarette-off';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:cinema */
+    case Cinema = 'vadivam:cinema';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:circle */
     case Circle = 'vadivam:circle';
 
@@ -1200,6 +1356,12 @@ enum Vadivam: string
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:circle-arrow-down */
     case CircleArrowDown = 'vadivam:circle-arrow-down';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:circle-arrow-down-left-exit */
+    case CircleArrowDownLeftExit = 'vadivam:circle-arrow-down-left-exit';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:circle-arrow-down-right-exit */
+    case CircleArrowDownRightExit = 'vadivam:circle-arrow-down-right-exit';
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:circle-arrow-left */
     case CircleArrowLeft = 'vadivam:circle-arrow-left';
@@ -1221,6 +1383,15 @@ enum Vadivam: string
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:circle-arrow-up */
     case CircleArrowUp = 'vadivam:circle-arrow-up';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:circle-arrow-up-left-exit */
+    case CircleArrowUpLeftExit = 'vadivam:circle-arrow-up-left-exit';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:circle-arrow-up-right-exit */
+    case CircleArrowUpRightExit = 'vadivam:circle-arrow-up-right-exit';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:circle-bounce */
+    case CircleBounce = 'vadivam:circle-bounce';
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:circle-check */
     case CircleCheck = 'vadivam:circle-check';
@@ -1284,6 +1455,9 @@ enum Vadivam: string
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:circle-fading-arrow-up */
     case CircleFadingArrowUp = 'vadivam:circle-fading-arrow-up';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:circle-fading-check */
+    case CircleFadingCheck = 'vadivam:circle-fading-check';
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:circle-fading-play */
     case CircleFadingPlay = 'vadivam:circle-fading-play';
@@ -1375,6 +1549,9 @@ enum Vadivam: string
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:circle-letter-z */
     case CircleLetterZ = 'vadivam:circle-letter-z';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:circle-list */
+    case CircleList = 'vadivam:circle-list';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:circle-minus */
     case CircleMinus = 'vadivam:circle-minus';
 
@@ -1398,6 +1575,9 @@ enum Vadivam: string
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:circle-percent */
     case CirclePercent = 'vadivam:circle-percent';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:circle-person-arms-spread */
+    case CirclePersonArmsSpread = 'vadivam:circle-person-arms-spread';
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:circle-pile */
     case CirclePile = 'vadivam:circle-pile';
@@ -3247,6 +3427,18 @@ enum Vadivam: string
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:link-2-off */
     case Link_2Off = 'vadivam:link-2-off';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:link-broken */
+    case LinkBroken = 'vadivam:link-broken';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:link-horizontal */
+    case LinkHorizontal = 'vadivam:link-horizontal';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:link-horizontal-broken */
+    case LinkHorizontalBroken = 'vadivam:link-horizontal-broken';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:link-horizontal-off */
+    case LinkHorizontalOff = 'vadivam:link-horizontal-off';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:list */
     case List = 'vadivam:list';
 
@@ -3844,6 +4036,12 @@ enum Vadivam: string
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:navigation-off */
     case NavigationOff = 'vadivam:navigation-off';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:navigation-vertical */
+    case NavigationVertical = 'vadivam:navigation-vertical';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:navigation-vertical-off */
+    case NavigationVerticalOff = 'vadivam:navigation-vertical-off';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:nepali-rupee */
     case NepaliRupee = 'vadivam:nepali-rupee';
 
@@ -4090,8 +4288,17 @@ enum Vadivam: string
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:perfume-bottle */
     case PerfumeBottle = 'vadivam:perfume-bottle';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:person-arms-spread */
+    case PersonArmsSpread = 'vadivam:person-arms-spread';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:person-cycling */
+    case PersonCycling = 'vadivam:person-cycling';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:person-standing */
     case PersonStanding = 'vadivam:person-standing';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:person-wheelchair-mobility */
+    case PersonWheelchairMobility = 'vadivam:person-wheelchair-mobility';
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:phi */
     case Phi = 'vadivam:phi';
@@ -4933,8 +5140,14 @@ enum Vadivam: string
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:square-arrow-down-left */
     case SquareArrowDownLeft = 'vadivam:square-arrow-down-left';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:square-arrow-down-left-exit */
+    case SquareArrowDownLeftExit = 'vadivam:square-arrow-down-left-exit';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:square-arrow-down-right */
     case SquareArrowDownRight = 'vadivam:square-arrow-down-right';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:square-arrow-down-right-exit */
+    case SquareArrowDownRightExit = 'vadivam:square-arrow-down-right-exit';
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:square-arrow-left */
     case SquareArrowLeft = 'vadivam:square-arrow-left';
@@ -4966,11 +5179,29 @@ enum Vadivam: string
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:square-arrow-up-left */
     case SquareArrowUpLeft = 'vadivam:square-arrow-up-left';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:square-arrow-up-left-exit */
+    case SquareArrowUpLeftExit = 'vadivam:square-arrow-up-left-exit';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:square-arrow-up-right */
     case SquareArrowUpRight = 'vadivam:square-arrow-up-right';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:square-arrow-up-right-exit */
+    case SquareArrowUpRightExit = 'vadivam:square-arrow-up-right-exit';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:square-asterisk */
     case SquareAsterisk = 'vadivam:square-asterisk';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:square-axis-dashed-horizontal */
+    case SquareAxisDashedHorizontal = 'vadivam:square-axis-dashed-horizontal';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:square-axis-dashed-vertical */
+    case SquareAxisDashedVertical = 'vadivam:square-axis-dashed-vertical';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:square-axis-horizontal */
+    case SquareAxisHorizontal = 'vadivam:square-axis-horizontal';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:square-axis-vertical */
+    case SquareAxisVertical = 'vadivam:square-axis-vertical';
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:square-bookmark */
     case SquareBookmark = 'vadivam:square-bookmark';
