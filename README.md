@@ -15,6 +15,8 @@ composer require iconify-set/vadivam
 
 ## Usage
 
+This package ties in seamlessly with the [Laravel Iconify API](https://github.com/abetwothree/laravel-iconify-api) for rendering icons in a Laravel application. However, this package also works standalone for your personal use as needed.
+
 Each icon is a case of the string-backed `IconifySet\Vadivam` enum. The case value is the full Iconify icon name.
 
 ```php
@@ -52,7 +54,7 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | Author | [Praveen Juge](https://github.com/praveenjuge/vadivam) |
 | License | [MIT](https://github.com/praveenjuge/vadivam/blob/main/LICENSE) (`MIT`) |
 | Category | UI 24px |
-| Upstream version | 0.0.83 |
+| Upstream version | 0.0.84 |
 | Grid height | 24px |
 | Colors | Monotone (uses `currentColor`) |
 | Tags | Precise Shapes, Has Padding, Uses Stroke |
