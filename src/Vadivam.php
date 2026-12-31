@@ -439,6 +439,9 @@ enum Vadivam: string
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:badge-minus */
     case BadgeMinus = 'vadivam:badge-minus';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:badge-off */
+    case BadgeOff = 'vadivam:badge-off';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:badge-percent */
     case BadgePercent = 'vadivam:badge-percent';
 
@@ -988,8 +991,17 @@ enum Vadivam: string
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:calendar-cog */
     case CalendarCog = 'vadivam:calendar-cog';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:calendar-day-first */
+    case CalendarDayFirst = 'vadivam:calendar-day-first';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:calendar-day-last */
+    case CalendarDayLast = 'vadivam:calendar-day-last';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:calendar-days */
     case CalendarDays = 'vadivam:calendar-days';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:calendar-dot */
+    case CalendarDot = 'vadivam:calendar-dot';
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:calendar-fold */
     case CalendarFold = 'vadivam:calendar-fold';
@@ -1084,8 +1096,14 @@ enum Vadivam: string
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:car-front */
     case CarFront = 'vadivam:car-front';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:car-plug */
+    case CarPlug = 'vadivam:car-plug';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:car-taxi-front */
     case CarTaxiFront = 'vadivam:car-taxi-front';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:car-zap */
+    case CarZap = 'vadivam:car-zap';
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:caravan */
     case Caravan = 'vadivam:caravan';
@@ -6043,6 +6061,9 @@ enum Vadivam: string
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:tag */
     case Tag = 'vadivam:tag';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:tag-cog */
+    case TagCog = 'vadivam:tag-cog';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:tag-plus */
     case TagPlus = 'vadivam:tag-plus';
 
@@ -6283,6 +6304,9 @@ enum Vadivam: string
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:trash-off */
     case TrashOff = 'vadivam:trash-off';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:trash-rotate-ccw */
+    case TrashRotateCcw = 'vadivam:trash-rotate-ccw';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:tree-deciduous */
     case TreeDeciduous = 'vadivam:tree-deciduous';
 
@@ -6418,6 +6442,9 @@ enum Vadivam: string
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:user-check */
     case UserCheck = 'vadivam:user-check';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:user-clock */
+    case UserClock = 'vadivam:user-clock';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:user-cog */
     case UserCog = 'vadivam:user-cog';
 
@@ -6514,11 +6541,17 @@ enum Vadivam: string
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:users-collaboration */
     case UsersCollaboration = 'vadivam:users-collaboration';
 
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:users-plus */
+    case UsersPlus = 'vadivam:users-plus';
+
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:users-round */
     case UsersRound = 'vadivam:users-round';
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:users-round-collaboration */
     case UsersRoundCollaboration = 'vadivam:users-round-collaboration';
+
+    /** @see https://icones.js.org/collection/vadivam?icon=vadivam:users-round-plus */
+    case UsersRoundPlus = 'vadivam:users-round-plus';
 
     /** @see https://icones.js.org/collection/vadivam?icon=vadivam:utensils */
     case Utensils = 'vadivam:utensils';
